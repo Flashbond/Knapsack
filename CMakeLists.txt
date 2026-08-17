@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.10)
-project(CubeSolver VERSION 1.0 LANGUAGES CXX)
+project(KnapsackSolver VERSION 1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 11)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -13,5 +13,5 @@ endif()
 
 find_package(Threads REQUIRED)
 
-add_executable(cube_solver src/main.cpp)
-target_link_libraries(cube_solver PRIVATE Threads::Threads)
+add_executable(knapsack_solver src/main.cpp)
+target_link_libraries(knapsack_solver PRIVATE Threads::Threads)
